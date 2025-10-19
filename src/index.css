@@ -4,17 +4,35 @@
   box-sizing: border-box;
 }
 
+:root {
+  --bg-start: #f7f9fc;
+  --bg-end: #f9fafb;
+  --brand: #3b82f6; /* Tailwind blue-500 vibe */
+  --brand-dark: #2563eb;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --ring: rgba(59, 130, 246, 0.25);
+}
+
 body {
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
     'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
     sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background-color: #f8f9fa;
-  color: #2c3e50;
+  background:
+    radial-gradient(1200px 600px at -10% -20%, rgba(99, 102, 241, 0.12), transparent 60%),
+    radial-gradient(800px 400px at 110% -10%, rgba(16, 185, 129, 0.12), transparent 60%),
+    linear-gradient(180deg, var(--bg-start) 0%, var(--bg-end) 100%);
+  color: var(--text);
+  min-height: 100vh;
 }
 
 code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
-} 
+}
+
+::selection {
+  background: var(--ring);
+}
